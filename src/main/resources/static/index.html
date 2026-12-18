@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GearLoop · Equipment library</title><link rel="stylesheet" href="/styles.css"><script defer src="/app.js"></script></head>
+<body><main><header><div><div class="eyebrow">GEARLOOP / COMMUNITY EQUIPMENT LIBRARY</div><h1>Good gear.<br>Ready for its next idea.</h1><p>Borrow a little possibility. Return it for the next person.</p></div><div class="stamp">LOCAL DEMO<br><b>04</b>SHARED TOOLS</div></header>
+<section class="summary" aria-label="Library overview"><article><span>Ready to borrow</span><strong id="available">—</strong></article><article><span>Out creating</span><strong id="borrowed">—</strong></article><article><span>Overdue</span><strong id="overdue">—</strong></article></section>
+<div class="toolbar"><h2>The equipment shelf</h2><label>View <select id="filter"><option value="all">All equipment</option><option value="available">Available</option><option value="borrowed">On loan</option></select></label><button id="refresh" class="secondary">Refresh</button></div>
+<p id="message" role="status" aria-live="polite">Loading the shelf…</p><section id="assets" class="grid" aria-label="Equipment"></section>
+<section class="history"><h2 id="history-title">Loan history</h2><p>Choose “History” on an item to see its borrowing trail.</p><div id="history"></div></section>
+<footer>Synthetic borrowers only · no login or notifications · Toronto calendar · maximum 14-day loan</footer></main>
+<dialog id="borrow-dialog"><form id="borrow-form"><div class="eyebrow">START SOMETHING</div><h2 id="borrow-title">Borrow equipment</h2><label>Borrower name<input id="borrower" required minlength="2" maxlength="80" autocomplete="off" placeholder="Alex Demo"></label><label>Return by<input id="due" type="date" required></label><p id="form-error" role="alert"></p><div class="actions"><button type="button" id="close-dialog" class="secondary">Cancel</button><button id="submit">Confirm loan</button></div><p class="hint">A retry of unchanged details uses the same request ID.</p></form></dialog>
+</body></html>
